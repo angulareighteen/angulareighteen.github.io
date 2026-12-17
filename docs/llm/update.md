@@ -88,3 +88,29 @@ info All dependencies
 Done in 2.70s.
 ```
 ```bash
+yarn run v1.22.22
+$ ng build --configuration production
+❯ Building...
+✔ Building...
+Initial chunk files | Names                    |  Raw size | Estimated transfer size
+main-Z7CH7MZZ.js    | main                     | 497.22 kB |               122.42 kB
+styles-AX2II72J.css | styles                   |   8.05 kB |                 1.31 kB
+
+                    | Initial total            | 505.27 kB |               123.73 kB
+
+Lazy chunk files    | Names                    |  Raw size | Estimated transfer size
+chunk-Dsk39kaj.js   | browser                  |  69.30 kB |                17.87 kB
+chunk-C38xsogA.js   | quiz-component           |  43.20 kB |                10.29 kB
+chunk-B-OHoWrY.js   | -                        |  23.32 kB |                 5.41 kB
+chunk--MPoYBfS.js   | key-industries-component |   3.76 kB |                 1.17 kB
+chunk-xYSDqCZT.js   | news-component           |   3.30 kB |                 1.40 kB
+chunk-bKMYX7np.js   | home-component           |   1.15 kB |               529 bytes
+chunk-DXS_eXpn.js   | playground-component     | 456 bytes |               456 bytes
+chunk-B3uYc6Vm.js   | loader-io-component      | 305 bytes |               305 bytes
+
+Application bundle generation complete. [5.461 seconds] - 2026-12-17T07:20:30.068Z
+
+Output location: /home/kushal/src/angular/angulareighteen.github.io/public
+
+Done in 6.88s.
+```
